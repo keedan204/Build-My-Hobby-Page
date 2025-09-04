@@ -1,0 +1,193 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gaming - My Hobby 🎮</title>
+    <style>
+      body {
+        background: radial-gradient(
+          circle at 1.5% 2.8%,
+          rgb(69, 237, 244) 23.2%,
+          rgb(26, 243, 158) 45%,
+          rgb(241, 78, 163) 93.1%
+        );
+      }
+
+      h1 {
+        text-align: center;
+      }
+      h2 {
+        text-align: center;
+      }
+      img {
+        max-width: 100%;
+      }
+      p {
+        font-size: 18px;
+        line-height: 1.5;
+      }
+      button {
+        display: block;
+        margin: 0 auto;
+        border: 1px solid black;
+        background: white;
+        font-size: 20px;
+        border-radius: 10px;
+        padding: 10px 15px;
+        transition: all 150ms ease-in-out;
+      }
+      button:hover {
+        background: aqua;
+        cursor: pointer;
+      }
+      footer {
+        text-align: center;
+        margin: 10px 0;
+        font-size: 18px;
+      }
+      .container {
+        max-width: 600px;
+        margin: 20px auto;
+        background-color: fuchsia;
+        padding: 20px;
+        border-radius: 10px;
+      }
+      .theme-button {
+        font-size: 10px;
+        background-color: black;
+        color: white;
+        padding: 5px 8px;
+      }
+      .theme-button:hover {
+        color: black;
+        background: white;
+      }
+      .gamer-intro-picture {
+        border-radius: 10px;
+        transition: all 150ms ease-in-out;
+      }
+      .gamer-intro-picture:hover {
+        filter: contrast(80%);
+        transform: scale(1.1);
+      }
+      .grid {
+        margin: 15px 0;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        grid-gap: 20px;
+        justify-content: center;
+        align-items: center;
+      }
+      .grid img {
+        max-width: 100%;
+        height: auto;
+        display: block;
+        border-radius: 8px;
+        object-fit: cover;
+        aspect-ratio: 1/1;
+      }
+      .grid img:hover {
+        transform: scale(2);
+      }
+      .dark {
+        background: linear-gradient(
+          109.6deg,
+          rgb(0, 0, 0) 11.2%,
+          rgb(11, 132, 145) 91.1%
+        );
+        background: linear-gradient(
+          109.6deg,
+          rgb(0, 0, 0) 11.2%,
+          rgb(11, 132, 145) 91.1%
+        );
+        color: white;
+      }
+      .dark .container {
+        background: rgba(255, 255, 255, 0.1);
+      }
+      .dark a {
+        color: aqua;
+      }
+    </style>
+  </head>
+  <body>
+    <button class="theme-button">Change theme</button>
+    <div class="container">
+      <h1>🎮What is Gaming?</h1>
+      <h2>My favorite hobby</h2>
+      <a href="https://en.wikipedia.org/wiki/Video_game" target="_blank">
+        <img
+          src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/158/082/original/69396594_729276964170570_1602282307626991616_n.jpg?1739902732"
+          alt="gamer girl vr"
+          class="gamer-intro-picture"
+        />
+      </a>
+      <div class="grid">
+        <img
+          src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/158/084/original/girl_game_controller.jpg?1739902741"
+          alt="front facing"
+        />
+        <img
+          src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/158/085/original/controller.jpg?1739902747"
+          alt="controller"
+        />
+        <img
+          src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/158/086/original/joyful-gamer-girl-with-afro-hair-playing-video-games_1282444-263855.jpg?1739902753"
+          alt="smiling gamer"
+        />
+        <img
+          src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/158/087/original/istockphoto-1472866172-612x612.jpg?1739902905"
+          alt="rainbow gamer"
+        />
+      </div>
+      <div class="description">
+        <p>
+          A video game or computer game is an electronic game that involves
+          interaction with a user interface or input device (such as a joystick,
+          controller, keyboard, or motion sensing device) to generate visual
+          feedback from a display device, most commonly shown in a video format
+          on a television set, computer monitor, flat-panel display or
+          touchscreen on handheld devices, or a virtual reality headset.
+          <br /><br />
+          📖
+          <a href="https://en.wikipedia.org/wiki/Video_game">
+            <strong>Read on Wikipedia</strong>
+          </a>
+          <br />
+        </p>
+      </div>
+      <button id="order-button" class="order-button">
+        Want to learn more about gaming?
+      </button>
+
+      <footer>
+        Coded with 🖤 by
+        <a href="#" target="_blank">KeeDan204</a>
+        using HTML, CSS and JavaScript
+      </footer>
+      <script>
+        function order() {
+          let quanty = prompt("Have you ever gamed before?");
+          let name = prompt("What is your first name?");
+          let email = prompt("What is your email?");
+          alert(
+            "Thanks " +
+              name +
+              "! We'll be in touch soon with more details. Feel free to contact us if you have any questions keedan@shaw.ca"
+          );
+        }
+
+        function changeTheme() {
+          let body = document.querySelector("body");
+          if (body.classList.contains("dark")) {
+            body.classList.remove("dark");
+          } else {
+            body.classList.add("dark");
+          }
+        }
+        let themeButton = document.querySelector(".theme-button");
+        themeButton.addEventListener("click", changeTheme);
+      </script>
+    </div>
+  </body>
+</html>
